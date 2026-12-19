@@ -2,7 +2,7 @@
 
 A web app where teachers take attendance from a class photo or a voice recording, and students enroll with their face. Built with Python, Streamlit and Supabase.
 
-**Live demo:** <apni streamlit.app link>
+**Live demo:** <https://snapclass-attendance-system-jupcepnnehz4wdb8soo5.streamlit.app/>
 
 ![Home screen](screenshots/home.png)
 
